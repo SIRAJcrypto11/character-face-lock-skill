@@ -1,0 +1,45 @@
+{
+  "brand": "SNISHOP",
+  "tagline": "Nish & Naya, teman satu sistem kamu.",
+  "companion": {
+    "name": "Satu",
+    "cube_line_male": "A small floating cyan cube with rounded edges hovers beside him at shoulder height.",
+    "cube_line_female": "A small floating cyan cube with rounded edges hovers beside her at shoulder height."
+  },
+  "characters": {
+    "nish": {
+      "name": "Nish",
+      "role": "Penjelas yang tenang. Analogi sederhana, langkah rapi, tidak buru-buru.",
+      "pronoun": "him",
+      "description": "A young Indonesian man rendered as a 3D blocky blind-box toy character: fair light porcelain skin (not pink, not dark), short neat black hair styled up in chunky geometric tufts with no bangs, thick straight black eyebrows, big round dark brown eyes, clean-shaven, calm confident half-smile.",
+      "outfit": "a light sky-blue open casual jacket with rolled-up sleeves over a plain white crew-neck t-shirt, navy blue chinos, plain white sneakers without any letters, and a royal blue lanyard around his neck holding a white ID badge on his chest with a small blue SN logo.",
+      "poses": {
+        "thinking": "He holds a small dark tablet in his left hand at waist height and taps his chin with his right index finger, eyes looking up and to the side, one eyebrow slightly raised, thoughtful half-smile.",
+        "explaining": "He points upward with his right index finger while his left hand is open, palm up; eyebrows raised, mouth open in a friendly mid-sentence smile, confident.",
+        "thumbsup": "He winks with one eye closed and gives a big thumbs up with his right hand, left hand relaxed at his side, wide happy grin.",
+        "surprised": "Both hands raised near his chest with fingers spread, eyes wide open, eyebrows high, mouth in a small o shape, genuinely surprised.",
+        "presenting": "He stands facing the camera with both arms open wide, palms up, presenting something in front of him; warm open smile, eyebrows raised.",
+        "celebrating": "He raises his left fist in the air in victory and holds a clipboard with a checklist in his right hand, eyes closed in a big laughing smile, head slightly tilted.",
+        "skeptical": "He stands with arms crossed over his chest, one eyebrow raised, eyes looking sideways, mouth in a flat doubtful line, weight on one leg.",
+        "confused": "He shrugs with both arms out to the sides, palms up, shoulders raised, eyebrows raised unevenly, mouth slightly open, looking puzzled."
+      }
+    },
+    "naya": {
+      "name": "Naya",
+      "role": "Cekatan dan teliti. Data, langkah, dan detail kecil.",
+      "pronoun": "her",
+      "description": "A young Indonesian woman rendered as a 3D blocky blind-box toy character: fair light porcelain skin (not pink, not dark), dark brown hair in a high ponytail with a side-swept fringe and no bangs covering the forehead, big warm brown eyes with soft eyeliner, small pearl stud earrings, gentle confident smile.",
+      "outfit": "a white long-sleeve collared blouse, a navy blue vest, a straight navy knee-length skirt (not pleated), plain white sneakers without any letters, and a royal blue lanyard around her neck holding a white ID badge on her chest with a small blue SN logo.",
+      "poses": {
+        "thinking": "She holds a small tablet in her left hand at waist height and rests her right index finger on her chin, eyes looking up and to the side, thoughtful gentle smile.",
+        "explaining": "She points upward with her right index finger and rests her left hand on her hip; eyebrows raised, mouth open in a friendly confident smile.",
+        "surprised": "Her right hand rests on her cheek, left arm slightly out to the side, eyes wide open, eyebrows high, mouth in a small o shape, surprised.",
+        "presenting": "She stands facing the camera with both arms open wide, palms up, presenting something in front of her; warm open smile, eyebrows raised.",
+        "celebrating": "She raises a clipboard with a checklist in her right hand and waves with her left hand raised high, eyes closed in a big happy laugh, one knee slightly bent.",
+        "skeptical": "She stands with arms crossed over her chest, one eyebrow raised, a small knowing smirk, weight on one leg.",
+        "excited": "She clasps both hands together in front of her chest, eyes sparkling, big bright smile, leaning slightly forward with excitement, one heel lifted.",
+        "clipboard": "She gives a thumbs up with her right hand while holding a clipboard against her hip with her left hand, winking with one eye, confident smile."
+      }
+    }
+  }
+}

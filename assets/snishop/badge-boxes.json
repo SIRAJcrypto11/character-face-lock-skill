@@ -1,0 +1,18 @@
+[
+ {"image": "nish/nish-01-thinking.jpg", "out": "nish-01-thinking.jpg", "box": [493, 801, 555, 872], "frame": "blue"},
+ {"image": "nish/nish-02-explaining.jpg", "out": "nish-02-explaining.jpg", "box": [494, 772, 554, 840], "frame": "blue"},
+ {"image": "nish/nish-03-thumbsup.jpg", "out": "nish-03-thumbsup.jpg", "box": [494, 824, 556, 890], "frame": "blue"},
+ {"image": "nish/nish-04-surprised.jpg", "out": "nish-04-surprised.jpg", "box": [490, 802, 544, 866], "frame": "blue"},
+ {"image": "nish/nish-05-presenting.jpg", "out": "nish-05-presenting.jpg", "box": [498, 768, 556, 834], "frame": "blue"},
+ {"image": "nish/nish-06-celebrating.jpg", "out": "nish-06-celebrating.jpg", "box": [488, 790, 548, 858], "frame": "blue"},
+ {"image": "nish/nish-07-skeptical.jpg", "out": "nish-07-skeptical.jpg", "box": [498, 833, 555, 893], "frame": "blue"},
+ {"image": "nish/nish-08-confused.jpg", "out": "nish-08-confused.jpg", "box": [480, 880, 546, 954], "frame": "blue"},
+ {"image": "naya/naya-01-thinking.jpg", "out": "naya-01-thinking.jpg", "box": [516, 734, 582, 826], "frame": "silver"},
+ {"image": "naya/naya-02-explaining.jpg", "out": "naya-02-explaining.jpg", "box": [506, 838, 586, 942], "frame": "silver"},
+ {"image": "naya/naya-03-surprised.jpg", "out": "naya-03-surprised.jpg", "box": [482, 754, 550, 840], "frame": "silver"},
+ {"image": "naya/naya-04-presenting.jpg", "out": "naya-04-presenting.jpg", "box": [494, 728, 564, 816], "frame": "silver"},
+ {"image": "naya/naya-05-celebrating.jpg", "out": "naya-05-celebrating.jpg", "box": [494, 750, 566, 844], "frame": "silver"},
+ {"image": "naya/naya-06-skeptical.jpg", "out": "naya-06-skeptical.jpg", "box": [494, 814, 564, 876], "frame": "silver"},
+ {"image": "naya/naya-07-excited.jpg", "out": "naya-07-excited.jpg", "box": [498, 812, 570, 882], "frame": "silver"},
+ {"image": "naya/naya-08-clipboard.jpg", "out": "naya-08-clipboard.jpg", "box": [498, 766, 570, 858], "frame": "silver"}
+]
