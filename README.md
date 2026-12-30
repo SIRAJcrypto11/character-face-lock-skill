@@ -14,10 +14,10 @@ Repo ini sudah siap pakai untuk duo maskot SNISHOP: **Nish** dan **Naya**.
 | `SKILL.md` | Instruksi utama untuk agent (frontmatter skill) |
 | `assets/snishop/nish/nish-face-lock.png` | Potret netral Nish, wajah yang dikunci |
 | `assets/snishop/naya/naya-face-lock.png` | Potret netral Naya, wajah yang dikunci |
-| `assets/snishop/nish/nish-01..08-*.jpg` | 8 pose final Nish, badge sudah berlogo SN |
-| `assets/snishop/naya/naya-01..08-*.jpg` | 8 pose final Naya, badge sudah berlogo SN |
-| `assets/snishop/nish-all-poses.jpg` | Contact sheet 8 pose Nish |
-| `assets/snishop/naya-all-poses.jpg` | Contact sheet 8 pose Naya |
+| `assets/snishop/nish/nish-01..08-*.png` | 8 pose final Nish, PNG lossless 1024×1536, badge sudah berlogo SN |
+| `assets/snishop/naya/naya-01..08-*.png` | 8 pose final Naya, PNG lossless 1024×1536, badge sudah berlogo SN |
+| `assets/snishop/nish-all-poses.png` | Contact sheet 8 pose Nish |
+| `assets/snishop/naya-all-poses.png` | Contact sheet 8 pose Naya |
 | `assets/snishop/characters.json` | Profil karakter dan teks pose bawaan |
 | `assets/snishop/badge-boxes.json` | Koordinat badge terverifikasi untuk 16 pose |
 | `assets/snishop/logo-snishop-mark.png` | Monogram SN untuk kartu nama |
@@ -58,7 +58,7 @@ python scripts/add_logo_to_badge.py --manifest assets/snishop/badge-boxes.json \
   --logo assets/snishop/logo-snishop-mark.png --out-dir out/
 
 # 5. contact sheet berlabel
-python scripts/contact_sheet.py --out sheet.jpg --labels --dir out/
+python scripts/contact_sheet.py --out sheet.png --labels --dir out/
 ```
 
 Kebutuhan: Python 3.9+, Pillow, numpy. Penempelan logo berjalan lokal, tanpa

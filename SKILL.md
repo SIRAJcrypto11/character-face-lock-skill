@@ -16,9 +16,9 @@ The face stays the same person; only the expression, pose and props change.
 | --- | --- |
 | `assets/snishop/nish/nish-face-lock.png` | Approved neutral portrait of Nish (the lock) |
 | `assets/snishop/naya/naya-face-lock.png` | Approved neutral portrait of Naya (the lock) |
-| `assets/snishop/nish/nish-0X-*.jpg` | 8 finished Nish poses, badge already branded |
-| `assets/snishop/naya/naya-0X-*.jpg` | 8 finished Naya poses, badge already branded |
-| `assets/snishop/nish-all-poses.jpg`, `naya-all-poses.jpg` | Contact sheets for review |
+| `assets/snishop/nish/nish-0X-*.png` | 8 finished Nish poses, lossless PNG 1024x1536, badge already branded |
+| `assets/snishop/naya/naya-0X-*.png` | 8 finished Naya poses, lossless PNG 1024x1536, badge already branded |
+| `assets/snishop/nish-all-poses.png`, `naya-all-poses.png` | Contact sheets for review |
 | `assets/snishop/characters.json` | Character profiles and built-in pose text |
 | `assets/snishop/badge-boxes.json` | Verified badge pixel boxes for the 16 shipped poses |
 | `assets/snishop/logo-snishop-mark.png` | Blue SN monogram placed on the ID badge |
@@ -57,7 +57,7 @@ The face stays the same person; only the expression, pose and props change.
 7. Build a contact sheet and check the badge zoom before delivering:
 
    ```bash
-   python scripts/contact_sheet.py --out sheet.jpg --labels --dir final/
+   python scripts/contact_sheet.py --out sheet.png --labels --dir final/
    ```
 
 ## Rules that keep the face locked

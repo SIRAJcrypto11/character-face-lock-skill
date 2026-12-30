@@ -74,7 +74,7 @@ assets/snishop/
   badge-boxes.json       verified badge boxes for the 16 shipped poses
   logo-snishop-mark.png  badge monogram
   logo-snishop-wordmark.webp
-  nish/ nish-face-lock.png + nish-01..08 jpg
-  naya/ naya-face-lock.png + naya-01..08 jpg
-  nish-all-poses.jpg, naya-all-poses.jpg
+  nish/ nish-face-lock.png + nish-01..08 png (lossless 1024x1536)
+  naya/ naya-face-lock.png + naya-01..08 png (lossless 1024x1536)
+  nish-all-poses.png, naya-all-poses.png
 ```

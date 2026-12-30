@@ -2,8 +2,8 @@
 """Build a labeled contact sheet from a list of images.
 
 Usage:
-  python contact_sheet.py --out sheet.jpg --cols 4 --thumb 360x540 img1.png img2.png ...
-  python contact_sheet.py --out sheet.jpg --dir assets/snishop/nish --pattern "*.png"
+  python contact_sheet.py --out sheet.png --cols 4 --thumb 512x768 img1.png img2.png ...
+  python contact_sheet.py --out sheet.png --dir assets/snishop/nish --pattern "*.png"
 """
 import argparse
 import glob
@@ -28,7 +28,10 @@ def build(paths, out, cols=4, thumb=(360, 540), labels=False, bg="white"):
             name = os.path.splitext(os.path.basename(p))[0]
             draw.text(((i % cols) * tw + 6, (i // cols) * (th + label_h) + th + 4), name, fill=(40, 40, 40))
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-    sheet.save(out, quality=88)
+    if out.lower().endswith((".jpg", ".jpeg")):
+        sheet.save(out, quality=92, subsampling=0)
+    else:
+        sheet.save(out, optimize=True)
     return out
 
 
